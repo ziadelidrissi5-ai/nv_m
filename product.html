@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Canapé Palazzo — Maison Élite. Canapé de luxe en velours anthracite, structure en frêne massif. Fabrication artisanale française.">
+  <title>Canapé Palazzo — Maison Élite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-follower" aria-hidden="true"></div>
+
+<!-- ═══════════════ HEADER ═══════════════════════════════════════ -->
+<header id="header scrolled" id="header" style="background:rgba(255,255,255,0.97); box-shadow:0 1px 0 rgba(0,0,0,0.08)">
+  <div class="header-inner">
+    <a href="index.html" class="logo">Maison <span>É</span>lite</a>
+    <nav class="nav-main">
+      <div class="nav-item">
+        <a href="collection.html" class="nav-link active">Collections</a>
+      </div>
+      <a href="index.html#designers" class="nav-link">Designers</a>
+      <a href="index.html#story" class="nav-link">Savoir-faire</a>
+      <a href="#" class="nav-link">Showrooms</a>
+    </nav>
+    <div class="header-icons">
+      <a href="#" aria-label="Recherche">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </a>
+      <a href="#" aria-label="Mon compte">
+        <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="#" aria-label="Favoris">
+        <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </a>
+      <a href="#" aria-label="Panier" data-open-cart>
+        <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count">0</span>
+      </a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav">
+  <div class="mobile-nav-links">
+    <a href="collection.html" class="mobile-nav-link">Collections</a>
+    <a href="index.html#designers" class="mobile-nav-link">Designers</a>
+    <a href="index.html#story" class="mobile-nav-link">Savoir-faire</a>
+    <a href="#" class="mobile-nav-link">Showrooms</a>
+  </div>
+</nav>
+
+<!-- ═══════════════ BREADCRUMB ════════════════════════════════════ -->
+<div style="padding: calc(var(--header-h) + 1rem) 4vw 0; font-size:0.72rem; letter-spacing:0.08em; color:var(--gray)">
+  <nav aria-label="Fil d'Ariane">
+    <a href="index.html" style="color:var(--gray); transition:color 0.2s" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--gray)'">Accueil</a>
+    <span style="margin:0 0.5rem">›</span>
+    <a href="collection.html" style="color:var(--gray); transition:color 0.2s" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--gray)'">Salon</a>
+    <span style="margin:0 0.5rem">›</span>
+    <span>Canapé Palazzo</span>
+  </nav>
+</div>
+
+<!-- ═══════════════ PRODUCT LAYOUT ═══════════════════════════════ -->
+<main class="product-page">
+  <div class="product-layout">
+
+    <!-- ── Gallery ───────────────────────────────────────────── -->
+    <div class="product-gallery">
+      <div class="product-gallery-main" id="mainGallery" role="img" aria-label="Image principale du Canapé Palazzo">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=85&auto=format&fit=crop"
+             alt="Canapé Palazzo — Vue principale" id="mainImg">
+      </div>
+      <div class="product-gallery-thumbs" role="list" aria-label="Vignettes du produit">
+        <div class="thumb active" role="listitem" tabindex="0" aria-label="Vue 1">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=200&q=70&auto=format&fit=crop" alt="Vue 1">
+        </div>
+        <div class="thumb" role="listitem" tabindex="0" aria-label="Vue 2">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=200&q=70&auto=format&fit=crop" alt="Vue 2 — Détail tissu">
+        </div>
+        <div class="thumb" role="listitem" tabindex="0" aria-label="Vue 3">
+          <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=200&q=70&auto=format&fit=crop" alt="Vue 3 — Angle">
+        </div>
+        <div class="thumb" role="listitem" tabindex="0" aria-label="Vue 4">
+          <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=200&q=70&auto=format&fit=crop" alt="Vue 4 — Ambiance">
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Product Details ───────────────────────────────────── -->
+    <div class="product-details">
+
+      <p class="product-brand caps">Maison Élite × Marc Delacroix</p>
+      <h1>Canapé Palazzo</h1>
+
+      <div class="product-rating">
+        <div class="stars" aria-label="4.9 sur 5 étoiles">
+          <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+        </div>
+        <a href="#reviews" style="font-size:0.78rem; color:var(--gray); text-decoration:underline">47 avis clients</a>
+      </div>
+
+      <div class="price-block">
+        <span class="price-main">8 950 €</span>
+        <span class="price-per-month">ou 298 €/mois</span>
+      </div>
+
+      <!-- Urgency -->
+      <div class="urgency">
+        <span class="urgency-dot"></span>
+        <span>Plus que <strong>3 exemplaires</strong> disponibles en velours anthracite</span>
+      </div>
+
+      <p class="product-desc">
+        Le canapé Palazzo incarne l'alliance parfaite entre le raffinement esthétique
+        et le confort absolu. Conçu par Marc Delacroix, sa silhouette épurée aux lignes
+        généreuses invite à la détente sans jamais sacrifier l'élégance. La structure
+        en frêne massif garantit une solidité à toute épreuve, tandis que le velours
+        côtelé enveloppe dans une douceur incomparable.
+      </p>
+
+      <!-- Color Configurator -->
+      <div class="config-section">
+        <div class="config-label">
+          Coloris <span>Anthracite</span>
+        </div>
+        <div class="color-swatches" role="radiogroup" aria-label="Choisir un coloris">
+          <button class="color-swatch active" style="background:#3d3d3d"
+                  title="Anthracite" data-color="Anthracite"
+                  aria-label="Anthracite" aria-pressed="true"></button>
+          <button class="color-swatch" style="background:#b8935a"
+                  title="Caramel" data-color="Caramel"
+                  aria-label="Caramel" aria-pressed="false"></button>
+          <button class="color-swatch" style="background:#f5f0e8"
+                  title="Ivoire" data-color="Ivoire"
+                  aria-label="Ivoire" aria-pressed="false"
+                  style="border:1px solid var(--beige-dark)"></button>
+          <button class="color-swatch" style="background:#2c4a6e"
+                  title="Bleu Nuit" data-color="Bleu Nuit"
+                  aria-label="Bleu Nuit" aria-pressed="false"></button>
+          <button class="color-swatch" style="background:#4a3728"
+                  title="Chocolat" data-color="Chocolat"
+                  aria-label="Chocolat" aria-pressed="false"></button>
+        </div>
+      </div>
+
+      <!-- Material Configurator -->
+      <div class="config-section">
+        <div class="config-label">
+          Matière <span>Velours côtelé</span>
+        </div>
+        <div class="material-options" role="radiogroup" aria-label="Choisir une matière">
+          <button class="material-option active" aria-pressed="true">Velours côtelé</button>
+          <button class="material-option" aria-pressed="false">Lin naturel</button>
+          <button class="material-option" aria-pressed="false">Cuir pleine fleur</button>
+          <button class="material-option" aria-pressed="false">Bouclé</button>
+        </div>
+      </div>
+
+      <!-- Size -->
+      <div class="config-section">
+        <div class="config-label">
+          Dimensions <span>3 places — 240 cm</span>
+        </div>
+        <div class="material-options" role="radiogroup" aria-label="Choisir une taille">
+          <button class="material-option" aria-pressed="false">2P — 195 cm</button>
+          <button class="material-option active" aria-pressed="true">3P — 240 cm</button>
+          <button class="material-option" aria-pressed="false">3P XL — 270 cm</button>
+          <button class="material-option" aria-pressed="false">Méridienne</button>
+        </div>
+      </div>
+
+      <!-- Add to Cart -->
+      <div class="sticky-add-cart">
+        <button class="btn-add-cart" style="flex:1"
+                data-add-cart
+                data-product="prod-001"
+                data-name="Canapé Palazzo"
+                data-brand="Maison Élite"
+                data-price="8950"
+                data-image="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80"
+                data-variant="Anthracite — Velours — 3P">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          Ajouter au panier — 8 950 €
+        </button>
+        <button class="btn-wishlist-large" data-wishlist="prod-001" aria-label="Ajouter aux favoris">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+      </div>
+
+      <!-- Trust Icons -->
+      <div class="product-trust">
+        <div class="ptrust-item">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <span>Livraison<br>offerte</span>
+        </div>
+        <div class="ptrust-item">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Garantie<br>10 ans</span>
+        </div>
+        <div class="ptrust-item">
+          <svg viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          <span>Retours<br>30 jours</span>
+        </div>
+      </div>
+
+      <!-- Accordion -->
+      <div class="product-accordion">
+        <div class="accordion-item">
+          <button class="accordion-trigger open">
+            Description & Détails
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="accordion-content" style="max-height:500px">
+            <div class="accordion-content-inner">
+              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.5rem">
+                <li>• Structure : Frêne massif certifié FSC, pieds en laiton brossé</li>
+                <li>• Assise : Mousse haute résilience 38 kg/m³ + garnissage plumes naturelles</li>
+                <li>• Revêtement : Velours côtelé 380 g/m², traitement anti-tache</li>
+                <li>• Dimensions : L240 × P97 × H80 cm, assise H44 cm</li>
+                <li>• Poids : 89 kg</li>
+                <li>• Fabriqué en France — Atelier Maison Élite, Lyon</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger">
+            Livraison & Installation
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              <p>Livraison en 4 à 8 semaines. Livraison en chambre avec déballage et installation
+              inclus. Nos techniciens prennent soin de votre intérieur et repartent avec tous les emballages.</p>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger">
+            Entretien & Garantie
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              <p>Nettoyage à sec uniquement pour le velours. Garantie 10 ans sur la structure,
+              2 ans sur le revêtement. Service après-vente dédié disponible 6j/7.</p>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger">
+            Service Personnalisation
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              <p>Plus de 120 coloris disponibles sur commande. Configuration sur mesure (dimensions,
+              finitions, pieds) dans notre service conciergerie. Délai supplémentaire de 2 à 4 semaines.</p>
+              <a href="#" style="color:var(--gold); font-size:0.85rem; text-decoration:underline; display:block; margin-top:0.8rem">
+                Contacter notre atelier →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════ REVIEWS ══════════════════════════════════ -->
+  <section class="section" id="reviews" aria-labelledby="reviews-title">
+    <div style="max-width:900px; margin:0 auto">
+
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:3rem" data-reveal>
+        <div>
+          <span class="section-eyebrow caps">Avis Clients</span>
+          <h2 id="reviews-title">Ce qu'ils <em>en disent</em></h2>
+        </div>
+        <div style="text-align:right">
+          <div style="font-family:var(--font-serif); font-size:4rem; line-height:1; color:var(--gold)">4.9</div>
+          <div class="stars" style="justify-content:flex-end; margin-bottom:0.3rem">
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <span style="font-size:0.72rem; color:var(--gray)">Basé sur 47 avis</span>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:2rem">
+        <!-- Review 1 -->
+        <div style="padding:2rem; background:var(--gray-light); border-left:3px solid var(--gold)" data-reveal>
+          <div class="stars" style="margin-bottom:0.8rem">
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <p style="font-family:var(--font-serif); font-size:1.05rem; font-style:italic; line-height:1.7; margin-bottom:1rem">
+            "Absolument magnifique. La couleur anthracite est encore plus belle en vrai qu'en photo.
+            Le velours est d'une qualité exceptionnelle, doux comme une caresse. Installation impeccable
+            par les techniciens. Je recommande sans hésitation."
+          </p>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.75rem; color:var(--gray)">
+            <span><strong style="color:var(--text)">Claire M.</strong> — Architecte d'intérieur, Paris</span>
+            <span>Mars 2026 · Achat vérifié ✓</span>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div style="padding:2rem; background:var(--gray-light); border-left:3px solid var(--beige-dark)" data-reveal>
+          <div class="stars" style="margin-bottom:0.8rem">
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <p style="font-family:var(--font-serif); font-size:1.05rem; font-style:italic; line-height:1.7; margin-bottom:1rem">
+            "Deuxième achat chez Maison Élite après un fauteuil il y a 3 ans. La cohérence de qualité
+            entre les deux achats est remarquable. Ce canapé est devenu la pièce maîtresse de notre
+            salon. Très solide, le velours ne s'affaisse pas."
+          </p>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.75rem; color:var(--gray)">
+            <span><strong style="color:var(--text)">Philippe D.</strong> — Médecin, Bordeaux</span>
+            <span>Février 2026 · Achat vérifié ✓</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ SIMILAR PRODUCTS ════════════════════════ -->
+  <section class="section bg-beige" aria-labelledby="similar-title">
+    <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:3rem" data-reveal>
+      <div>
+        <span class="section-eyebrow caps">Vous aimerez aussi</span>
+        <h2 id="similar-title">Dans le même <em>univers</em></h2>
+      </div>
+    </div>
+
+    <div class="products-grid" style="grid-template-columns:repeat(3,1fr)">
+      <!-- Similar 1 -->
+      <article class="product-card"
+               data-product="prod-003" data-category="fauteuil"
+               data-name="Fauteuil Sérénité" data-brand="Studio Lumière"
+               data-price="3650" data-image="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=600&q=80"
+               data-reveal data-delay="0">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=600&q=80&auto=format&fit=crop"
+               alt="Fauteuil Sérénité" loading="lazy">
+          <div class="product-actions">
+            <button class="product-quick-view" data-quick-view>Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand caps">Studio Lumière</p>
+          <h4><a href="product.html">Fauteuil Sérénité</a></h4>
+          <div class="product-price"><span class="price">3 650 €</span></div>
+        </div>
+      </article>
+
+      <!-- Similar 2 -->
+      <article class="product-card"
+               data-product="prod-005" data-category="table"
+               data-name="Table Basse Origami" data-brand="Maison Élite"
+               data-price="2800"
+               data-reveal data-delay="100">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?w=600&q=80&auto=format&fit=crop"
+               alt="Table Basse Origami" loading="lazy">
+          <div class="product-actions">
+            <button class="product-quick-view" data-quick-view>Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand caps">Maison Élite</p>
+          <h4><a href="product.html">Table Basse Origami</a></h4>
+          <div class="product-price"><span class="price">2 800 €</span></div>
+        </div>
+      </article>
+
+      <!-- Similar 3 -->
+      <article class="product-card"
+               data-product="prod-006" data-category="luminaire"
+               data-name="Suspension Solstice" data-brand="Lumière Absolue"
+               data-price="1950"
+               data-reveal data-delay="200">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1513506003901-1e6a35068a93?w=600&q=80&auto=format&fit=crop"
+               alt="Suspension Solstice" loading="lazy">
+          <div class="product-actions">
+            <button class="product-quick-view" data-quick-view>Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand caps">Lumière Absolue</p>
+          <h4><a href="product.html">Suspension Solstice</a></h4>
+          <div class="product-price"><span class="price">1 950 €</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<!-- Cart Drawer & Modal (same as index.html) -->
+<div class="cart-overlay" role="dialog" aria-label="Panier" aria-modal="true"></div>
+<aside class="cart-drawer">
+  <div class="cart-header">
+    <h3>Mon Panier</h3>
+    <button class="cart-close" aria-label="Fermer">
+      <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-subtotal">
+      <span class="cart-subtotal-label">Sous-total</span>
+      <span class="cart-subtotal-price">0,00 €</span>
+    </div>
+    <p class="cart-note">Livraison et taxes calculées à la validation</p>
+    <a href="#" class="cart-checkout-btn">Finaliser la commande →</a>
+  </div>
+</aside>
+
+<div class="modal-overlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-image"><img src="" alt=""></div>
+    <div class="modal-content">
+      <p class="modal-product-brand product-brand caps"></p>
+      <h3 class="modal-product-name" style="font-size:1.8rem; margin:0.5rem 0"></h3>
+      <p class="modal-product-price price" style="font-size:1.5rem; margin:1rem 0"></p>
+      <div class="divider"></div>
+      <button class="btn-add-cart" style="margin-top:1.5rem">Ajouter au panier</button>
+    </div>
+    <button class="modal-close" aria-label="Fermer">
+      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="1.5">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer id="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Maison <span>É</span>lite</a>
+      <p>Mobilier de prestige, collections exclusives. Fabrication artisanale française depuis 1987.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Collections</h5>
+      <ul>
+        <li><a href="collection.html?cat=salon">Salon</a></li>
+        <li><a href="collection.html?cat=chambre">Chambre</a></li>
+        <li><a href="collection.html?cat=bureau">Bureau</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#">Sur mesure</a></li>
+        <li><a href="#">Showrooms</a></li>
+        <li><a href="#">Conciergerie</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Aide</h5>
+      <ul>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Livraison</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Maison Élite. Tous droits réservés.</p>
+    <div class="payment-icons">
+      <span class="payment-icon">VISA</span>
+      <span class="payment-icon">MC</span>
+      <span class="payment-icon">AMEX</span>
+      <span class="payment-icon">APPLE PAY</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Canapé Palazzo",
+  "description": "Canapé de luxe en velours côtelé, structure en frêne massif. Collection Maison Élite × Marc Delacroix.",
+  "brand": { "@type": "Brand", "name": "Maison Élite" },
+  "offers": {
+    "@type": "Offer",
+    "price": "8950",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/LimitedAvailability"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "47"
+  }
+}
+</script>
+</body>
+</html>

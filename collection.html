@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Collections de mobilier luxe Maison Élite — Canapés, tables, fauteuils, luminaires. Filtrez par style, matière et prix.">
+  <title>Collections — Maison Élite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-follower" aria-hidden="true"></div>
+
+<!-- Header -->
+<header id="header" style="background:rgba(255,255,255,0.97); box-shadow:0 1px 0 rgba(0,0,0,0.08)">
+  <div class="header-inner">
+    <a href="index.html" class="logo">Maison <span>É</span>lite</a>
+    <nav class="nav-main">
+      <div class="nav-item">
+        <a href="collection.html" class="nav-link active">Collections</a>
+      </div>
+      <a href="index.html#designers" class="nav-link">Designers</a>
+      <a href="index.html#story" class="nav-link">Savoir-faire</a>
+      <a href="#" class="nav-link">Showrooms</a>
+    </nav>
+    <div class="header-icons">
+      <a href="#" aria-label="Recherche">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </a>
+      <a href="#" aria-label="Mon compte">
+        <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="#" aria-label="Favoris">
+        <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </a>
+      <a href="#" aria-label="Panier" data-open-cart>
+        <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count">0</span>
+      </a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav">
+  <div class="mobile-nav-links">
+    <a href="collection.html" class="mobile-nav-link">Collections</a>
+    <a href="index.html#designers" class="mobile-nav-link">Designers</a>
+    <a href="index.html#story" class="mobile-nav-link">Savoir-faire</a>
+    <a href="#" class="mobile-nav-link">Showrooms</a>
+  </div>
+</nav>
+
+<!-- ═══════════════ COLLECTION HERO ══════════════════════════════ -->
+<div class="collection-hero" style="padding-top:var(--header-h)">
+  <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1800&q=80&auto=format&fit=crop"
+       alt="Collection Salon Maison Élite" fetchpriority="high">
+  <div class="collection-hero-content" data-reveal>
+    <span class="section-eyebrow caps" style="color:rgba(255,255,255,0.7)">Salon</span>
+    <h1 style="font-style:italic; color:white">Collections <br>Complètes</h1>
+    <p style="color:rgba(255,255,255,0.75); margin-top:0.8rem; font-size:0.9rem">
+      47 pièces d'exception pour sublimer votre intérieur
+    </p>
+  </div>
+</div>
+
+<!-- ═══════════════ COLLECTION LAYOUT ════════════════════════════ -->
+<div class="collection-layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" aria-label="Filtres">
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">Catégorie</h3>
+      <div class="sidebar-options">
+        <label class="sidebar-option checked" data-value="all">
+          <span class="checkbox"></span> Tout voir (147)
+        </label>
+        <label class="sidebar-option checked" data-value="canape">
+          <span class="checkbox"></span> Canapés & Sofas (23)
+        </label>
+        <label class="sidebar-option" data-value="fauteuil">
+          <span class="checkbox"></span> Fauteuils (18)
+        </label>
+        <label class="sidebar-option" data-value="table">
+          <span class="checkbox"></span> Tables (31)
+        </label>
+        <label class="sidebar-option" data-value="luminaire">
+          <span class="checkbox"></span> Luminaires (22)
+        </label>
+        <label class="sidebar-option" data-value="chambre">
+          <span class="checkbox"></span> Chambre (28)
+        </label>
+        <label class="sidebar-option" data-value="exterieur">
+          <span class="checkbox"></span> Extérieur (25)
+        </label>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">Matière</h3>
+      <div class="sidebar-options">
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Velours
+        </label>
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Cuir naturel
+        </label>
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Lin & Coton
+        </label>
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Bois massif
+        </label>
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Marbre
+        </label>
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Laiton & Métal
+        </label>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">Budget</h3>
+      <div class="price-range">
+        <input type="range" class="range-input" min="500" max="20000" value="15000" aria-label="Prix maximum">
+        <div class="range-labels">
+          <span>500 €</span>
+          <span class="range-max">15 000 €</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">Designer</h3>
+      <div class="sidebar-options">
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Marc Delacroix
+        </label>
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Sofia Esposito
+        </label>
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Kenji Watanabe
+        </label>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">Disponibilité</h3>
+      <div class="sidebar-options">
+        <label class="sidebar-option">
+          <span class="checkbox"></span> En stock
+        </label>
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Sur commande
+        </label>
+        <label class="sidebar-option">
+          <span class="checkbox"></span> Promotions
+        </label>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Top bar -->
+    <div class="filters-bar">
+      <div style="font-size:0.78rem; color:var(--gray)">
+        <strong style="color:var(--text)">147 produits</strong> trouvés
+      </div>
+      <div style="display:flex; align-items:center; gap:1.5rem">
+        <!-- Mobile filter toggle -->
+        <button style="display:none; font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--black); align-items:center; gap:0.5rem"
+                id="mobileFilters">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="20" y2="12"/>
+            <line x1="12" y1="18" x2="20" y2="18"/>
+          </svg>
+          Filtres
+        </button>
+        <select class="sort-select" aria-label="Trier par">
+          <option>Popularité</option>
+          <option>Prix : croissant</option>
+          <option>Prix : décroissant</option>
+          <option>Nouveautés</option>
+          <option>Meilleures notes</option>
+        </select>
+        <!-- View toggle -->
+        <div style="display:flex; gap:4px">
+          <button aria-label="Grille 4 colonnes" style="padding:4px; opacity:1">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+              <rect x="0" y="0" width="7" height="7"/><rect x="9" y="0" width="7" height="7"/>
+              <rect x="0" y="9" width="7" height="7"/><rect x="9" y="9" width="7" height="7"/>
+            </svg>
+          </button>
+          <button aria-label="Grille 2 colonnes" style="padding:4px; opacity:0.4">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+              <rect x="0" y="0" width="7" height="16"/><rect x="9" y="0" width="7" height="16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid" style="grid-template-columns:repeat(3,1fr)">
+
+      <!-- Product 1 -->
+      <article class="product-card"
+               data-product="prod-001" data-category="canape"
+               data-name="Canapé Palazzo" data-brand="Maison Élite"
+               data-price="8950" data-image="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80"
+               data-reveal data-delay="0">
+        <div class="product-img-wrap">
+          <span class="product-badge new">Nouveau</span>
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80&auto=format&fit=crop"
+               alt="Canapé Palazzo" loading="lazy">
+          <div class="product-actions">
+            <button class="product-quick-view" data-quick-view>Aperçu rapide</button>
+            <button class="product-wishlist-btn" data-wishlist="prod-001">
+              <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              Favoris
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand caps">Maison Élite</p>
+          <h4><a href="product.html">Canapé Palazzo</a></h4>
+          <div class="product-price"><span class="price">8 950 €</span></div>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="product-card"
+               data-product="prod-002" data-category="table"
+               data-name="Table Obsidienne" data-brand="Atelier Noir"
+               data-price="4200"
+               data-reveal data-delay="80">
+        <div class="product-img-wrap">
+          <span class="product-badge sale">−20%</span>
+          <img src="https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?w=600&q=80&auto=format&fit=crop"
+               alt="Table Obsidienne" loading="lazy">
+          <div class="product-actions">
+            <button class="product-quick-view" data-quick-view>Aperçu rapide</button>
+            <button class="product-wishlist-btn" data-wishlist="prod-002">
+              <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              Favoris
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand caps">Atelier Noir</p>
+          <h4><a href="product.html">Table Obsidienne</a></h4>
+          <div class="product-price">
+            <span class="price">4 200 €</span>
+            <span class="price-old">5 250 €</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="product-card"
+               data-product="prod-003" data-category="fauteuil"
+               data-name="Fauteuil Sérénité" data-brand="Studio Lumière"
+               data-price="3650"
+               data-reveal data-delay="160">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=600&q=80&auto=format&fit=crop"
+               alt="Fauteuil Sérénité" loading="lazy">
+          <div class="product-actions">
+            <button class="product-quick-view" data-quick-view>Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand caps">Studio Lumière</p>
+          <h4><a href="product.html">Fauteuil Sérénité</a></h4>
+          <div class="product-price"><span class="price">3 650 €</span></div>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="product-card"
+               data-product="prod-004" data-category="luminaire"
+               data-name="Suspension Aurore" data-brand="Lumière Absolue"
+               data-price="2890"
+               data-reveal data-delay="0">
+        <div class="product-img-wrap">
+          <span class="product-badge new">Exclusivité</span>
+          <img src="https://images.unsplash.com/photo-1513506003901-1e6a35068a93?w=600&q=80&auto=format&fit=crop"
+               alt="Suspension Aurore" loading="lazy">
+          <div class="product-actions">
+            <button class="product-quick-view" data-quick-view>Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand caps">Lumière Absolue</p>
+          <h4><a href="product.html">Suspension Aurore</a></h4>
+          <div class="product-price"><span class="price">2 890 €</span></div>
+        </div>
+      </article>
+
+      <!-- Product 5 -->
+      <article class="product-card"
+               data-product="prod-007" data-category="canape"
+               data-name="Canapé Riviera" data-brand="Maison Élite"
+               data-price="11200"
+               data-reveal data-delay="80">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=600&q=80&auto=format&fit=crop"
+               alt="Canapé Riviera" loading="lazy">
+          <div class="product-actions">
+            <button class="product-quick-view" data-quick-view>Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand caps">Maison Élite</p>
+          <h4><a href="product.html">Canapé Riviera</a></h4>
+          <div class="product-price"><span class="price">11 200 €</span></div>
+        </div>
+      </article>
+
+      <!-- Product 6 -->
+      <article class="product-card"
+               data-product="prod-008" data-category="table"
+               data-name="Table de Repas Atlas" data-brand="Atelier Noir"
+               data-price="6800"
+               data-reveal data-delay="160">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=600&q=80&auto=format&fit=crop"
+               alt="Table de Repas Atlas" loading="lazy">
+          <div class="product-actions">
+            <button class="product-quick-view" data-quick-view>Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand caps">Atelier Noir</p>
+          <h4><a href="product.html">Table de Repas Atlas</a></h4>
+          <div class="product-price"><span class="price">6 800 €</span></div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Load More -->
+    <div style="text-align:center; margin-top:4rem; padding-top:3rem; border-top:1px solid var(--beige-mid)">
+      <p style="font-size:0.78rem; color:var(--gray); margin-bottom:1.5rem">
+        Affichage de 6 produits sur 147
+      </p>
+      <button class="btn btn-dark" style="min-width:220px">
+        Charger plus
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 5v14M5 12h14"/>
+        </svg>
+      </button>
+    </div>
+
+  </main>
+</div>
+
+<!-- Cart Drawer -->
+<div class="cart-overlay" role="dialog" aria-modal="true"></div>
+<aside class="cart-drawer">
+  <div class="cart-header">
+    <h3>Mon Panier</h3>
+    <button class="cart-close" aria-label="Fermer">
+      <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-subtotal">
+      <span class="cart-subtotal-label">Sous-total</span>
+      <span class="cart-subtotal-price">0,00 €</span>
+    </div>
+    <p class="cart-note">Livraison et taxes calculées à la validation</p>
+    <a href="#" class="cart-checkout-btn">Finaliser la commande →</a>
+  </div>
+</aside>
+
+<!-- Quick View Modal -->
+<div class="modal-overlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-image"><img src="" alt=""></div>
+    <div class="modal-content">
+      <p class="modal-product-brand product-brand caps"></p>
+      <h3 class="modal-product-name" style="font-size:1.8rem; margin:0.5rem 0"></h3>
+      <p class="modal-product-price price" style="font-size:1.5rem; margin:1rem 0"></p>
+      <div class="divider"></div>
+      <button class="btn-add-cart" style="margin-top:1.5rem">Ajouter au panier</button>
+      <a href="product.html" class="btn-ghost caps" style="display:inline-flex; margin-top:1rem; font-size:0.7rem; letter-spacing:0.1em">
+        Voir le produit <span class="arrow"></span>
+      </a>
+    </div>
+    <button class="modal-close" aria-label="Fermer">
+      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="1.5">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<footer id="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Maison <span>É</span>lite</a>
+      <p>Mobilier de prestige, collections exclusives. Fabrication artisanale française depuis 1987.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Collections</h5>
+      <ul>
+        <li><a href="collection.html?cat=salon">Salon</a></li>
+        <li><a href="collection.html?cat=salle-a-manger">Salle à Manger</a></li>
+        <li><a href="collection.html?cat=chambre">Chambre</a></li>
+        <li><a href="collection.html?cat=bureau">Bureau</a></li>
+        <li><a href="collection.html?cat=exterieur">Extérieur</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#">Sur mesure</a></li>
+        <li><a href="#">Showrooms</a></li>
+        <li><a href="#">Conciergerie</a></li>
+        <li><a href="#">Livraison</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Aide</h5>
+      <ul>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Livraison & Retours</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Mentions légales</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Maison Élite. Tous droits réservés.</p>
+    <div class="payment-icons">
+      <span class="payment-icon">VISA</span>
+      <span class="payment-icon">MC</span>
+      <span class="payment-icon">AMEX</span>
+      <span class="payment-icon">APPLE PAY</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
